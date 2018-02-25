@@ -6,6 +6,8 @@ https://github.com/Microsoft/vscode-go/wiki/Debugging-Go-code-using-VS-Code  -- 
 https://github.com/derekparker/delve/blob/master/Documentation/installation/osx/install.md -- delve install
 GOBIN was required to be set explicitly on mac
 
+***
+
 # Probably going to be useful now/shortly. 
 ## Data Types / Validation
 ### Marshalling Time?
@@ -29,6 +31,7 @@ https://security.stackexchange.com/questions/71877/why-should-i-persist-oauth-2-
 ### Logging out
 https://github.com/RichardKnop/go-oauth2-server/blob/d6fc7d3d288f369333cae84f3bc4de8b6fea8e72/web/logout.go
 
+***
 
 # Useful in future maybe? Future reference
 ## Building a Web App + Auth
@@ -53,6 +56,8 @@ Server->GoogleAuth Flow: https://developers.google.com/identity/sign-in/web/serv
 https://74th.github.io/vscode-debug-specs/golang/#debugging-google-app-engine
 https://medium.com/@dbenque/debugging-golang-appengine-module-with-visual-studio-code-85b3aa59e0f
 https://cloud.google.com/appengine/docs/standard/go/tools/localunittesting/
+
+***
 
 # Archived - Previously Useful Links
 ### Golang OAUTH2 Implementations
