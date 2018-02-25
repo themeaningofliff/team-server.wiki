@@ -46,15 +46,23 @@ https://blog.rapid7.com/2016/07/13/quick-security-wins-in-golang/
 
 ## Server Auth
 https://developers.google.com/identity/protocols/OpenIDConnect#validatinganidtoken
+
 https://developers.google.com/identity/protocols/OAuth2UserAgent#validatetoken
+
 https://openid.net/specs/openid-connect-core-1_0.html#IDTokenValidation
+
 https://github.com/coreos/go-oidc/blob/v2/verify.go
+
 Server->GoogleAuth Flow: https://developers.google.com/identity/sign-in/web/server-side-flow
+
 // If we want to use other identity providers - https://github.com/markbates/goth
 
 ## Google Cloud
+
 https://74th.github.io/vscode-debug-specs/golang/#debugging-google-app-engine
+
 https://medium.com/@dbenque/debugging-golang-appengine-module-with-visual-studio-code-85b3aa59e0f
+
 https://cloud.google.com/appengine/docs/standard/go/tools/localunittesting/
 
 ***
@@ -62,13 +70,19 @@ https://cloud.google.com/appengine/docs/standard/go/tools/localunittesting/
 # Archived - Previously Useful Links
 ### Golang OAUTH2 Implementations
 https://github.com/go-oauth2/oauth2
+
 https://github.com/RichardKnop/go-oauth2-server
+
 https://www.ory.am/run-oauth2-server-open-source-api-security
 
 ### Auth0
+
 https://auth0.com/blog/authentication-in-golang/
+
 https://auth0.com/docs/getting-started/overview
 
 ### Routers
+
 https://husobee.github.io/golang/url-router/2015/06/15/why-do-all-golang-url-routers-suck.html
+
 https://github.com/husobee/vestigo
