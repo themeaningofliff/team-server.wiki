@@ -14,6 +14,9 @@ GOBIN was required to be set explicitly on mac
 ### Marshalling Time?
 https://ukiahsmith.com/blog/go-marshal-and-unmarshal-json-with-time-and-url-data/
 
+### Signing/Keystore
+https://docs.microsoft.com/en-us/xamarin/android/deploy-test/signing/keystore-signature?tabs=vswin
+
 ### Schema Validation?
 https://github.com/xeipuuv/gojsonschema
 
